@@ -1,0 +1,14 @@
+public class CommandLineArguments {
+	
+	public static void main(String[] args) {
+		
+		if(args.length!=2) {
+			System.out.println("Please enter two arguments");
+			String let1=args[0];
+			String let2=args[1];
+			
+			System.out.println(let1+" Edutech "+let2);
+		}
+	}
+
+}

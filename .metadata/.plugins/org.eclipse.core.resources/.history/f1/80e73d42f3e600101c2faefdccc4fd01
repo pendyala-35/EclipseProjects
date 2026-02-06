@@ -1,0 +1,10 @@
+package com.jdbc;
+
+public class JDBC_DML {
+	
+	public static void main(String[] args) throws ClassNotFoundException {
+		
+		
+	}
+
+}

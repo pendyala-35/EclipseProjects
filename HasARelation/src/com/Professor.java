@@ -1,0 +1,49 @@
+package com;
+
+public class Professor {
+
+	
+	private String name;
+	
+	private String subject;
+	
+	private int experience;
+	
+	public Professor()
+{
+		}
+	public Professor(String name, String subject, int experience) {
+		this.name=name;
+		this.experience=experience;
+		this.subject=subject;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public String getSubject() {
+		return subject;
+	}
+
+	public void setSubject(String subject) {
+		this.subject = subject;
+	}
+
+	public int getExperience() {
+		return experience;
+	}
+
+	public void setExperience(int experience) {
+		this.experience = experience;
+	}
+	@Override
+	public String toString() {
+		return "Professor [name="+name+", subject ="+subject+", experience= "+experience+"]";
+	}
+	
+}

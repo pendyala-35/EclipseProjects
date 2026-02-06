@@ -1,0 +1,15 @@
+package com.jdbc;
+
+import java.sql.DriverManager;
+
+//Here I will write the connection and statement details from here I will call at required locations 
+public class JDBC_Utility_class {
+	
+	public static void main(String[] args) {
+		
+		DriverManager.getConnection(null, null, null);
+		 
+		
+	}
+
+}

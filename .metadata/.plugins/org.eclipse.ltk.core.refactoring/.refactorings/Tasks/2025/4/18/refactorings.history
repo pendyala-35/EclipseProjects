@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;tasks.DirrerentWaysOfWritingPrimeProgram.java&apos; to &apos;DifferentWaysOfWritingPrimeProgram.java&apos;&#x0D;&#x0A;- Original project: &apos;Tasks&apos;&#x0D;&#x0A;- Original element: &apos;tasks.DirrerentWaysOfWritingPrimeProgram.java&apos;&#x0D;&#x0A;- Renamed element: &apos;tasks.DifferentWaysOfWritingPrimeProgram.java&apos;" description="Rename compilation unit &apos;DirrerentWaysOfWritingPrimeProgram.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;tasks{DirrerentWaysOfWritingPrimeProgram.java" name="DifferentWaysOfWritingPrimeProgram.java" references="false" stamp="1745729884545" version="1.0"/>
+</session>

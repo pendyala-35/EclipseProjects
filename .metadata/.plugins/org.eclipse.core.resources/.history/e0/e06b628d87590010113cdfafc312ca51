@@ -1,0 +1,36 @@
+package com.stream.practice;
+
+import java.util.Arrays;
+import java.util.Comparator;
+
+public class Practice2 {
+	
+	public static void main(String[] args) {
+		
+		//Given a sentence we need to find the word which have highest length
+		String s="I am learning java very fast";
+		
+	    String ans= Arrays.stream(s.split(" ")).max(Comparator.comparing(String::length)).get();
+		System.out.println(ans);
+		
+		String s1="Pendyala Mohana Venkata Sai";
+		String result= Arrays.stream(s1.split(" ")).max(Comparator.comparing(String::length)).get();
+		System.out.println(result);
+		
+		String large=Arrays.stream(s1.split(" ")).max(Comparator.comparing(String::length)).get();
+		System.out.println(large);
+		
+		String result1=Arrays.stream(s1.split(" ")).min(Comparator.comparing(n->n.length())).get();
+		System.out.println(result1);
+		
+		
+		//Remove duplicates from the given String and retuen in the same order
+		String s2="aabgaccads";
+        Arrays.stream(s2.split("")).distinct().forEach(n->System.out.print(n));
+        System.out.println();
+        Arrays.stream(s2.split("")).distinct().forEach(System.out::print);
+		
+		
+	}
+
+}

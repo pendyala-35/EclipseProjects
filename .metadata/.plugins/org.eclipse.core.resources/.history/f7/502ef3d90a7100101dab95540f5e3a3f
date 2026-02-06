@@ -1,0 +1,52 @@
+package com.hql;
+
+import java.util.List;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.query.MutationQuery;
+import org.hibernate.query.SelectionQuery;
+
+import com.entiy.Student;
+import com.utility.HibernateUtility;
+
+public class HQLClass {
+
+	public static void main(String[] args) {
+		
+		SessionFactory sessionFactory = HibernateUtility.getSessionFactory();
+		Session session = sessionFactory.openSession();
+		
+//		select(session);
+//	    selectWhere(session);
+		
+		////This method is used for DML operation insert, update,delete 
+		extracted(session);
+	}
+
+
+	private static void extracted(Session session) {
+		session.beginTransaction();
+		MutationQuery query = session.createMutationQuery("insert into Student (name, marks) values (?1,?2)");
+		query.setParameter(1,"Kalki");
+		query.setParameter(2, 67);
+		query.executeUpdate();
+		session.getTransaction().commit();
+		session.close();
+	}
+
+	
+	//This method is used for DQL operation select
+	private static void selectWhere(Session session) {
+		SelectionQuery<Student> query = session.createSelectionQuery("from Student where marks=?1", Student.class);
+		query.setParameter(1, 79);
+		List<Student> list = query.list();
+		System.out.println(list);
+	}
+	//This method is used for DQL operation select
+	private static void select(Session session) {
+		SelectionQuery<Student> query = session.createSelectionQuery("from Student", Student.class);
+		List<Student> list = query.list();
+		System.out.println(list);
+	}
+}

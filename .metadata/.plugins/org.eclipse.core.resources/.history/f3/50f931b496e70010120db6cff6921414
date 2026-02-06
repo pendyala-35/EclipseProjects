@@ -1,0 +1,23 @@
+package com.jdbc;
+
+import java.sql.Connection;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+//Here in DQL operation we will perform select operation
+public class DQL_operation {
+	
+	public static void main(String[] args) {
+		
+		JDBC_Utility_class class1=new JDBC_Utility_class();
+		try {
+			Connection connection = class1.getConnection();
+			Statement statement = connection.createStatement();
+		} catch (SQLException e) {
+			e.printStackTrace();
+		}
+		
+		
+	}
+
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<servers>
+  <server auto-publish-setting="2" auto-publish-time="1" configuration-id="/Servers/Tomcat v10.1 Server at localhost-config" deployDir="wtpwebapps" hostname="localhost" id="Tomcat v10.1 Server at localhost" name="Tomcat v10.1 Server at localhost" runtime-id="Apache Tomcat v10.1" server-type="org.eclipse.jst.server.tomcat.101" server-type-id="org.eclipse.jst.server.tomcat.101" start-timeout="60" stop-timeout="15" testEnvironment="true" timestamp="8">
+    <list key="modules" value0="FirstDynamicWebProject::org.eclipse.jst.jee.server:FirstDynamicWebProject::jst.web::6.0" value1="DynamicProjectPractice::org.eclipse.jst.jee.server:DynamicProjectPractice::jst.web::6.0" value2="SecondDynamicProject::org.eclipse.jst.jee.server:SecondDynamicProject::jst.web::6.0" value3="DynamicProject2::org.eclipse.jst.jee.server:DynamicProject2::jst.web::6.0" value4="ThirdDynamicProject::org.eclipse.jst.jee.server:ThirdDynamicProject::jst.web::6.0" value5="EmployeeManagement::org.eclipse.jst.jee.server:EmployeeManagement::jst.web::6.0" value6="GatedCommunityProject::org.eclipse.jst.jee.server:GatedCommunityProject::jst.web::6.0"/>
+  </server>
+</servers>

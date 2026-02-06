@@ -1,0 +1,60 @@
+package com;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+import java.io.FileOutputStream;
+import java.io.IOException;
+
+public class ByteStream3 {
+	 public static void main(String[] args) {
+		 ByteStream3 b=new ByteStream3();
+		 b.fileInput();
+		 b.fileOutput();
+		
+	}
+	 public void fileInput() {
+		 
+		 File file=new File("D:\\Hello.txt");
+		 FileInputStream fis;
+		 try {
+			 int temp;
+			fis=new FileInputStream(file);
+			while((temp=fis.read())!=-1) {
+				System.out.print((char)temp);
+			}
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		 catch(Exception e) {
+			 System.out.println(e);
+		 }
+		 
+	 }
+	 public void fileOutput() {
+		 File file=new File("D:\\Hello.txt");
+		 File file2=new File("D:\\Output.txt");
+		 FileInputStream fis;
+		 FileOutputStream fos;
+		 try {
+			 fis=new FileInputStream(file);
+			 fos=new FileOutputStream(file2);
+			 int temp;
+			 while((temp=fis.read())!=-1) {
+				 fos.write(temp);
+			 }
+			 
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	 }
+
+}

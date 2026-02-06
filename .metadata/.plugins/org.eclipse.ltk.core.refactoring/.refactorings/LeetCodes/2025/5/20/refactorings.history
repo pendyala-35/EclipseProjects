@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;leetcodes.PlusOne&apos; to &apos;PlusOne66&apos;&#x0D;&#x0A;- Original project: &apos;LeetCodes&apos;&#x0D;&#x0A;- Original element: &apos;leetcodes.PlusOne&apos;&#x0D;&#x0A;- Renamed element: &apos;leetcodes.PlusOne66&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;PlusOne&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;leetcodes{PlusOne.java[PlusOne" matchStrategy="1" name="PlusOne66" qualified="false" references="true" similarDeclarations="false" stamp="1747201635342" textual="false" version="1.0"/>
+</session>

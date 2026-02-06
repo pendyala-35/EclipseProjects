@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;DynamicProject2/src/main/webapp/singin.html&apos; to &apos;signin.html&apos;" description="Rename resource &apos;singin.html&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/singin.html" name="signin.html" stamp="1755060466054" updateReferences="true"/>
+</session>

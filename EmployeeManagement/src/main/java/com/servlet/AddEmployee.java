@@ -1,0 +1,31 @@
+package com.servlet;
+
+import jakarta.servlet.RequestDispatcher;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+
+import com.flm.dao.EmployeesDAO;
+import com.flm.model.Employees;
+
+@WebServlet("/addemployee")
+public class AddEmployee extends HttpServlet {
+	
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		String name = request.getParameter("name");
+		int age =Integer.parseInt(request.getParameter("age")) ;
+		String email = request.getParameter("email");
+		String phone_num = request.getParameter("phone_num");
+		double  salary = Double.parseDouble(request.getParameter("salary"));
+		Employees employees=new Employees(age, name, age, email, phone_num, salary);
+		EmployeesDAO employeesDAO=new EmployeesDAO();
+		employeesDAO.addEmployee(employees);
+		
+		RequestDispatcher requestDispatcher = request.getRequestDispatcher("employees");
+	    requestDispatcher.forward(request, response);
+	}
+
+}

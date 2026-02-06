@@ -1,0 +1,82 @@
+package com.entity;
+
+import java.util.List;
+
+import jakarta.persistence.CascadeType;
+import jakarta.persistence.Entity;
+import jakarta.persistence.FetchType;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+
+@Entity
+public class Person {
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private int personId;
+	
+	private String name;
+	
+	private String mobileNumber;
+	
+	@OneToMany(mappedBy = "person",cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+	private List<Orders> orders;
+	
+	public Person() {
+		
+	}
+
+	public int getPersonId() {
+		return personId;
+	}
+
+	public void setPersonId(int personId) {
+		this.personId = personId;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public String getMobileNumber() {
+		return mobileNumber;
+	}
+
+	public void setMobileNumber(String mobileNumber) {
+		this.mobileNumber = mobileNumber;
+	}
+
+	public List<Orders> getOrders() {
+		return orders;
+	}
+
+	public void setOrders(List<Orders> orders) {
+		this.orders = orders;
+	}
+	
+
+	public Person(String name, String mobileNumber) {
+		super();
+		this.name = name;
+		this.mobileNumber = mobileNumber;
+	}
+
+	public Person( String name, String mobileNumber, List<Orders> orders) {
+		super();
+		this.name = name;
+		this.mobileNumber = mobileNumber;
+		this.orders = orders;
+	}
+
+	@Override
+	public String toString() {
+		return "Person [personId=" + personId + ", name=" + name + ", mobileNumber=" + mobileNumber + "]";
+	}
+	
+
+}
